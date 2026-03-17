@@ -5,14 +5,14 @@
 :root {
     --bg: #fffcf2;
     --text: #495057;
-    --hover: #ccc5b9;
+    --hover: #cac0fa;
     --accent: #8774E1;
 }
 
 :root[data-theme='dark'] {
     --bg: #212121;
     --text: #fffcf2;
-    --hover: #ccc5b9;
+    --hover: #cac0fa;;
     --accent: #8774E1;
 }
 
@@ -48,9 +48,12 @@ nav a:hover {
     font-size: 1.1rem;
 }
 
-.change-theme-button {
-    cursor: pointer;
+#change-theme-button {
+    border: none;
     border-radius: 20px;
+    background-color: var(--hover);
+    color: #495057;
+    cursor: pointer;
     margin-top: 16px;
 }
 
@@ -134,6 +137,10 @@ p {
     white-space: nowrap;
 }
 
+.tag:hover {
+    background-color: var(--hover);
+}
+
 .projects a,
 .contacts a {
     text-decoration: none;
@@ -143,7 +150,7 @@ p {
 .projects a:hover,
 .contacts a:hover {
     cursor: pointer;
-    color: var(--accent);
+    color: var(--hover);
 }
 
 footer {
